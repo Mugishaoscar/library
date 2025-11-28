@@ -3,6 +3,7 @@
 #include "book.h"
 #include<vector>
 class library{
+    public:
     vector<book> books;
     book* findbook(string isbn);
 };

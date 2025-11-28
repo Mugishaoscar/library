@@ -2,9 +2,10 @@
 #define BOOK_H
 #include<string>
 using namespace std;
-string title;
-string isbn;
 class book{
+    string title;
+    string isbn;
+    public:
     book(string t,string i);
 
     string gettitle();
